@@ -9,7 +9,8 @@ To print the text on the console use
 
    print(str("Hello word!!!"))
 
-}```
+}
+```
 **it doesn't do any line break if you want use prinln() instead**
 ## println()
 # Print text
