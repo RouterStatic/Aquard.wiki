@@ -36,7 +36,7 @@ fn main() {
    x = int(6);
    if (x == 5) {
       
-   } else if (x > 5) {
+   } elif (x > 5) {
 
    }
 }
