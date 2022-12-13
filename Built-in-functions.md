@@ -1,3 +1,6 @@
+These functions are included with Aquard as they can help make a few things easier
+
+
 # Count function
 this function counts how many something is in something.
 We can ask ourselves how many characters(including spaces) are in string 'Hello, World!'
