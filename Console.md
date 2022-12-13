@@ -28,9 +28,7 @@ that does make one line break before the text
 ## console.input()
 get user input from console
 ```
-fnr getinput() {
-
-   return console.input;
-
+fn main() {
+   input = console.input();
 }
 ```
