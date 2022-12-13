@@ -1,4 +1,5 @@
-## note ignore println functions those are just example commands
+**note ignore println functions those are just example commands**
+
 
 # Main function
 This function is the entry point to your program
