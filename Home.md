@@ -5,7 +5,7 @@ This wiki shows the structure of how should code work and what should it do.
 Note: Aquard is in alpha
 
 # **TIPS**
-   *tip 1*
+   *Tip 1*
 Use spaces if something is inside of something.
 
 Example:
