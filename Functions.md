@@ -1,3 +1,5 @@
+##note ignore println functions those are just example commands
+
 # Declare standard function
 ```
 fn() {
@@ -14,6 +16,7 @@ fnr() {
 
 }
 ```
+##note return returns value or varible without return fnr function wouldn't work
 
 # Add arguments to function
 ```
