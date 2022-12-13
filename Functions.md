@@ -1,5 +1,5 @@
 # declare standard function
-`fn() { <br />
+`fn() { __
    println(str(i'm example code));
 }`
 # declare function with output(that returns something)
