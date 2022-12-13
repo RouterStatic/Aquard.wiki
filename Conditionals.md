@@ -11,7 +11,7 @@ fn main() {
 
 ```
 
-# Else
+# Else statements
 
 Else statements are written like this
 
@@ -27,7 +27,7 @@ fn main() {
 
 ```
 
-# Else if
+# Else if statements
 
 Else if statements are written like this
 
