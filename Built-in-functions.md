@@ -23,3 +23,13 @@ fn main() {
    
 }
 ```
+Too long?
+```
+fn main() {
+   uno = int(count(char,str(Hello world)));
+   due = list(char(.),char(,),char(!),char( ))
+   tre = int(count(due,str(Hello world)))
+   println(str(str(There are ),int(uno-tre)),str( letters in phrase Hello world))
+   
+}
+```
