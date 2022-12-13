@@ -34,3 +34,17 @@ fn(uno=str(i'm first argument),due=str(i'm second argument)) {`
 
 }
 ```
+
+# Main function
+This function is the entry point to your program
+
+```
+fn main() {
+
+}
+```
+
+
+
+
+
