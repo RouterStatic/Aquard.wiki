@@ -13,7 +13,7 @@ To print the text on the console use
 ```
 **it doesn't do any line break if you want use prinln() instead**
 ## println()
-# Print text
+# Print line of text with line break before
 To print the text on the console use
 ```fn main() {
 
