@@ -12,7 +12,8 @@ Declare float
 
 `example=float(1);`
 
-#Declare constants
+# Declare constants
+
 `@example=int(2);`
 
 
