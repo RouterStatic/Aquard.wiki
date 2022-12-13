@@ -5,14 +5,14 @@ This wiki shows the structure of how should code work and what should it do.
 Note: Aquard is in alpha
 
 # **TIPS**
-*tip 1*
-  Use spaces if something is inside of something ex.
-  ```
-fn example() {
+   *tip 1*
+     Use spaces if something is inside of something ex.
+     ```
+      fn example() {
 
-   println(str(i'm beautyful formatted code));
+         println(str(i'm beautyful formatted code));
 
-}
+      }
 ```
 
 not like
