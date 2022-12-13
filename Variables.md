@@ -1,4 +1,4 @@
-#Define variables
+# Define variables
 
 Declare string variable
 
