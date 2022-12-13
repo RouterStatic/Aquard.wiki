@@ -1,4 +1,4 @@
-# declare standard function
+# Declare standard function
 ```
 fn() {
    
@@ -6,7 +6,7 @@ fn() {
 
 }
 ```
-# declare function with output(that returns something)
+# Declare function with output(that returns something)
 ```
 fnr() {
 
@@ -15,7 +15,7 @@ fnr() {
 }
 ```
 
-# add arguments to function
+# Add arguments to function
 ```
 fn(uno=str(i'm first argument),due=str(i'm second argument)) {
 
