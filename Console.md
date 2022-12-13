@@ -5,9 +5,10 @@ print and println is an part of console, but it's outside the object it's just t
 # Print text
 ## print()
 To print the text on the console use
-```fn main() {
+```
+fn main() {
 
-   print(str("Hello word!!!"))
+   print(str("Hello word!!!"));
 
 }
 ```
@@ -16,7 +17,7 @@ To print the text on the console use
 To print the text with break line before on the console use
 ```fn main() {
 
-   println(str("Hello word!!!"))
+   println(str("Hello word!!!"));
 
 }```
 
@@ -24,8 +25,10 @@ that does make one line break before the text
 
 ## console.input()
 get user input from console
-```fnr getinput() {
+```
+fnr getinput() {
 
-   return console.input
+   return console.input;
 
-}```
+}
+```
