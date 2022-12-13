@@ -8,17 +8,17 @@ To print the text on the console use
 ```
 fn main() {
 
-   print(str("Hello word!!!"));
+   print(str("Hello World"));
 
 }
 ```
-**it doesn't do any line break if you want use prinln() instead**
+**it doesn't do any line break if you want use println() instead**
 ## println()
 To print the text with break line before on the console use
 ```
 fn main() {
 
-   println(str("Hello word!!!"));
+   println(str("Hello World"));
 
 }
 ```
