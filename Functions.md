@@ -33,7 +33,7 @@ fnr() {
 
 # Add arguments to function
 ```
-fn(uno=str(i'm first argument),due=str(i'm second argument)) {
+fn(uno=str(input()),due=str(input())) {
 
    println(str(uno));
 
@@ -48,6 +48,16 @@ fn(uno=str(i'm first argument),due=str(i'm second argument)) {`
 
    return(due);
 
+}
+```
+
+# make function with inputlist()
+if you want pass all arguments into list
+then use
+
+```
+fn example(uno=list(inputlist())) {
+   println(uno)
 }
 ```
 
