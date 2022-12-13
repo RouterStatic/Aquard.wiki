@@ -13,11 +13,17 @@ To print the text on the console use
 ```
 **it doesn't do any line break if you want use prinln() instead**
 ## println()
-# Print line of text with line break before
-To print the text on the console use
+To print the text with break line before on the console use
 ```fn main() {
 
    println(str("Hello word!!!"))
 
 }```
 that does make one line break before the text
+## console.input()
+get user input from console
+```fnr getinput() {
+
+   return console.input
+
+}```
