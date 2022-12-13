@@ -1,14 +1,17 @@
 # declare standard function
 `fn() {
-   println(str(i'm example code))
+   println(str(i'm example code));
 }`
 # declare function with output(that returns something)
 `fnr() {
-   return(str(Hey Buddy the code is working!!!))
+   return(str(Hey Buddy the code is working!!!));
 }`
 
 # add arguments to function
 `fn(uno=str(i'm first argument),due=str(i'm second argument)) {
-   println()
+   println(str(uno));
 }`
-`you can also use fnr with that`
+or
+`fn(uno=str(i'm first argument),due=str(i'm second argument)) {
+   return(due);
+}`
