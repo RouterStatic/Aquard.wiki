@@ -28,6 +28,7 @@ fn main() {
 
 # Subtraction
 All ways to subtract from a variable
+
 1:
 ```
 fn main() {
@@ -52,6 +53,7 @@ fn main() {
 ```
 # Multiplication
 All ways to multiply a variable
+
 1:
 ```
 fn main() {
@@ -70,6 +72,7 @@ fn main() {
 
 # Division
 All ways to divide a variable
+
 1:
 ```
 fn main() {
@@ -88,6 +91,7 @@ fn main() {
 
 # Modulus
 Heres how you can use the modulus operator
+
 1:
 ```
 fn main() {
