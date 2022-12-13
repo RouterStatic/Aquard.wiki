@@ -6,20 +6,22 @@ Note: Aquard is in alpha
 
 # **TIPS**
    *tip 1*
-Use spaces if something is inside of something ex.
+Use spaces if something is inside of something.
+
+Example:
 ```
 fn example() {
 
-   println(str(i'm beautyful formatted code));
+   println(str(i'm beautifully formatted code));
 
 }
 ```
 
-not like
+Don't do it like this:
 ```
 fn example() {
 
-println(str(i'm ugly least redeable code));
+println(str(i'm ugly least readable code));
 
 }
 ```
@@ -29,4 +31,4 @@ println(str(i'm ugly least redeable code));
 
 # Why is it for people that create compilers too?
 
-The thing is that we want more compilers for more launguages to make Aquard runnable almost everywhere.
+The thing is that we want more compilers for more languages to make Aquard runnable almost everywhere.
