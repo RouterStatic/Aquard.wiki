@@ -15,7 +15,8 @@ fn main() {
 **it doesn't do any line break if you want use prinln() instead**
 ## println()
 To print the text with break line before on the console use
-```fn main() {
+```
+fn main() {
 
    println(str("Hello word!!!"));
 
