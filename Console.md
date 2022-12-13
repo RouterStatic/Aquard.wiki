@@ -19,7 +19,9 @@ To print the text with break line before on the console use
    println(str("Hello word!!!"))
 
 }```
+
 that does make one line break before the text
+
 ## console.input()
 get user input from console
 ```fnr getinput() {
