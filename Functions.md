@@ -1,9 +1,9 @@
 # declare standard function
-`fn() {
-   println(str(i'm example code));
+`fn() {<br>
+   println(str(i'm example code));<br>
 }`
 # declare function with output(that returns something)
-`fnr() {
+`fnr() {<br>
    return(str(Hey Buddy the code is working!!!));
 }`
 
