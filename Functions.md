@@ -1,5 +1,4 @@
 # declare standard function
-* 
 `fn() {
    println(str(i'm example code))
 }`
