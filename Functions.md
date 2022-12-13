@@ -29,7 +29,7 @@ fnr() {
 
 }
 ```
-##note return returns value or varible without return fnr function wouldn't work
+**note return returns value or varible without return fnr function wouldn't work**
 
 # Add arguments to function
 ```
