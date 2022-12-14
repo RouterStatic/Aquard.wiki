@@ -6,7 +6,7 @@ Note: Aquard is in alpha
 
 # **TIPS**
    *Tip 1*
-Use spaces if something is inside of something.
+Use 3 spaces if something is inside of something.
 
 Example:
 ```
