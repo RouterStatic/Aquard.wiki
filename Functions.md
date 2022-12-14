@@ -44,7 +44,7 @@ fn(uno=str(input()),due=str(input())) {
 or
 
 ```
-fn(uno=str(i'm first argument),due=str(i'm second argument)) {`
+fnr(uno=str(i'm first argument),due=str(i'm second argument)) {
 
    return(due);
 
