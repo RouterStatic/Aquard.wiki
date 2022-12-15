@@ -23,7 +23,7 @@ fn main() {
 }
 ```
 
-that does make one line break after the text
+that does make one line break before the text
 
 ## console.input()
 get user input from console
